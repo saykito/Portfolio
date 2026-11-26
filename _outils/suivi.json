@@ -1,5 +1,5 @@
 {
- "maj": "23/11/2026",
+ "maj": "26/11/2026",
  "drive_file_id": "1YmmzHb8lhMU_8OPkgO3EAZd-bAupLOtnasm44iQfXh8",
  "lignes": [
   [
@@ -340,10 +340,10 @@
    "Mail",
    "contact@jesto.fr (adresse générale)",
    "09/11/2026",
-   "Envoyée",
+   "Relancée",
    "Aucune réponse",
    "",
-   "Brouillon de relance prêt (23/11)",
+   "Relancée le 23/11, attendre 2 semaines",
    "jesto",
    "01 88 32 11 32 (standard)"
   ],
@@ -355,10 +355,10 @@
    "Mail",
    "contact@acitechnology.fr (adresse générale)",
    "09/11/2026",
-   "Envoyée",
+   "Relancée",
    "Aucune réponse",
    "",
-   "Brouillon de relance prêt (23/11)",
+   "Relancée le 23/11, attendre 2 semaines",
    "aci-technology",
    "01 84 16 09 73 (standard)"
   ],
@@ -503,7 +503,7 @@
    "Grand groupe (automobile)",
    "Technicien",
    "Portail",
-   "Offre CS27 Bac+2/3 sur le portail Workday Renault",
+   "Offre « CS27 Bac+2/3 Stage technicien informatique » sur le portail Workday Renault : https://alliancewd.wd3.myworkdayjobs.com/fr-FR/renault-group-careers (chercher « technicien informatique »)",
    "",
    "À vérifier",
    "Compte Workday créé le 20/11, aucun mail de confirmation de Renault reçu",
