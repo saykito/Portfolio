@@ -32,3 +32,4 @@ Ce fichier garde les consignes de Yasin et les règles de l'IUT. La tâche quoti
 
 ## Précisions de Yasin (journal)
 - 28/11/2026 : tâche quotidienne, stage BUT2 et alternance BUT3, la qualité avant la quantité, numéros à appeler et lieux où se déplacer, brouillons Gmail uniquement (pas d'envoi automatique).
+- 28/11/2026 : pas de mail le samedi ni le dimanche. Le week-end, la tâche cherche et prépare les pages, mais ne crée aucun brouillon de candidature ni de relance ; les pistes par mail trouvées le week-end ont leur brouillon créé le lundi matin. Les appels sont proposés pour le lundi.
