@@ -15,6 +15,15 @@ Ce dossier commence par `_` : GitHub Pages ne le publie pas.
 - Cibles : grandes entreprises et entreprises privées. Grands groupes à surveiller en priorité sur leur site carrières : Orange, SFR, Bouygues Telecom, Free (Iliad), SNCF, RATP, Société Générale, BNP Paribas, Crédit Agricole, AXA, Renault, Stellantis, Thales, Airbus, Safran, EDF, Engie, TotalEnergies, Air France, La Poste, Capgemini, Sopra Steria, SPIE ICS, Axians, Econocom, Computacenter, SCC, Inetum, VINCI Energies (liste non limitative). Aussi les PME privées : ESN, infogérance, intégrateurs, opérateurs, hébergeurs, éditeurs, DSI de PME et ETI.
 - Pas de mairies, collectivités, administrations ni établissements publics administratifs (SNCF et RATP comptent comme grandes entreprises et sont acceptées).
 
+## Alternance BUT3 recherchée (rentrée 2027)
+- Contrat d'apprentissage d'1 an pour la 3e année de BUT Informatique à l'IUT de Marne-la-Vallée (parcours « Réalisation d'applications : conception, développement, validation », CFA partenaire : CFA Descartes), début en septembre 2027, fin en août 2028.
+- Rythme indiqué par l'IUT : une semaine à l'IUT, une semaine en entreprise (à confirmer avec la note de l'IUT si Yasin l'a fournie ; ne jamais inventer un autre rythme).
+- Missions visées : développement d'applications (web, PHP, Java, Python), data et bases de données, ou administration systèmes et réseaux / DevOps quand le poste comporte une part de développement (le parcours est orienté développement d'applications).
+- Phrase type : « Je recherche une alternance (contrat d'apprentissage) d'un an pour ma 3e année de BUT Informatique, à partir de septembre 2027, au rythme d'une semaine à l'IUT et d'une semaine en entreprise. »
+- Offres acceptées : alternance ou apprentissage Bac+3 / BUT / Licence, rentrée 2027, en Île-de-France. Exclure : contrats de 2 ou 3 ans qui exigent d'être en 1re ou 2e année, offres réservées aux Bac+4/5, écoles qui publient de fausses offres pour recruter des élèves.
+- Dans `_outils/candidatures.json`, ajouter `"type": "alternance"` : `build.py` affiche alors « Alternance, 1 an (BUT3) », « Septembre 2027 - août 2028 » et « BUT Informatique, 3e année en alternance » (surcharge possible avec `duree`, `periode`, `formation`). Le slug se termine par `-alternance` si l'entreprise a déjà une page de stage.
+- Dans le suivi, la colonne Type commence par « Alternance » ou « Stage ».
+
 ## Sélection (5 cibles par lot)
 1. Grandes entreprises et entreprises privées uniquement. Viser au moins 2 grands groupes par lot quand une offre compatible existe.
 2. Chaque cible doit prouver qu'elle cherche un stagiaire : de préférence une offre de stage publiée il y a moins de 30 jours (date visible sur l'offre ou sur le site carrières de l'employeur). À défaut, une page stages ou carrières active, ou des offres de stage de moins de 3 mois qui montrent qu'elle accueille des stagiaires. Pas de candidature spontanée à l'aveugle sans ce signal.

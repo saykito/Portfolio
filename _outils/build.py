@@ -218,14 +218,21 @@ def page(slug, c):
 <div class="pj-b"><div class="pj-t">{E(p['tag'])}</div><h3>{E(p['t'])}</h3><p>{E(p['d'])}</p>
 <div class="chips">{''.join(f'<span class="chip">{E(x)}</span>' for x in p['techs'])}</div></div></article>"""
     paras = "".join(f"<p>{E(x)}</p>" for x in c["paras"])
-    mailto = f"mailto:yasin.boukraa0@gmail.com?subject={E('Candidature stage ' + c['name'])}"
+    alt = c.get("type") == "alternance"
+    duree = c.get("duree", "Alternance, 1 an (BUT3)" if alt else "2 mois minimum")
+    periode = c.get("periode", "Septembre 2027 - août 2028" if alt else "Avril à fin août 2027")
+    formation = c.get("formation", "BUT Informatique, 3e année en alternance" if alt else "BUT Informatique, 2e année")
+    resume = f"{duree}, {periode[0].lower() + periode[1:]}"
+    resume_d = E(resume) if alt or "duree" in c or "periode" in c else "2 mois minimum d'avril à fin août 2027"
+    resume_og = E(resume) if alt or "duree" in c or "periode" in c else "2 mois minimum, d'avril à fin août 2027"
+    mailto = f"mailto:yasin.boukraa0@gmail.com?subject={E(('Candidature alternance ' if alt else 'Candidature stage ') + c['name'])}"
     return f"""<!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Yasin Boukraa · Candidature {E(c['name'])}</title>
 <meta name="robots" content="noindex,nofollow">
-<meta name="description" content="Candidature de Yasin Boukraa pour {E(c['name'])} : {E(c['poste'])}, 2 mois minimum d'avril à fin août 2027.">
+<meta name="description" content="Candidature de Yasin Boukraa pour {E(c['name'])} : {E(c['poste'])}, {resume_d}.">
 <meta property="og:title" content="Yasin Boukraa · Candidature {E(c['name'])}">
-<meta property="og:description" content="{E(c['poste'])} · 2 mois minimum, d'avril à fin août 2027">
+<meta property="og:description" content="{E(c['poste'])} · {resume_og}">
 <meta property="og:image" content="https://saykito.github.io/Portfolio/og-image.png">
 <meta name="theme-color" content="#060A12">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -245,9 +252,9 @@ def page(slug, c):
 <h1 class="rv">Bonjour <span class="a">{E(c.get('hello',c['name']))}</span>,<br>je m'appelle Yasin.</h1>
 <p class="term rv">&gt; <b>poste</b> <span id="typed" data-t="{E(c['poste'].lower())} {E(c.get('chez','chez '+c['name']))}"></span><span class="c"></span></p>
 <div class="facts rv">
-<div><span>Durée</span><b>2 mois minimum</b></div>
-<div><span>Période</span><b>Avril à fin août 2027</b></div>
-<div><span>Formation</span><b>BUT Informatique, 2e année</b></div>
+<div><span>Durée</span><b>{E(duree)}</b></div>
+<div><span>Période</span><b>{E(periode)}</b></div>
+<div><span>Formation</span><b>{E(formation)}</b></div>
 </div>
 <div class="btns rv">
 <a class="btn p" href="#lettre">{ICON['doc']}Lire ma lettre</a>
