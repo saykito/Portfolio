@@ -2,6 +2,8 @@
 
 Ce dossier commence par `_` : GitHub Pages ne le publie pas.
 
+Lire d'abord `_outils/MEMOIRE.md` : consignes de Yasin et règles de l'IUT, qui priment sur ce fichier.
+
 ## Profil
 - BUT Informatique 2e année, IUT de Marne-la-Vallée (Université Gustave Eiffel), 1re année validée.
 - Paris, permis B, véhiculé. yasin.boukraa0@gmail.com, 07 69 08 68 12.
@@ -17,8 +19,8 @@ Ce dossier commence par `_` : GitHub Pages ne le publie pas.
 
 ## Alternance BUT3 recherchée (rentrée 2027)
 - Contrat d'apprentissage d'1 an pour la 3e année de BUT Informatique à l'IUT de Marne-la-Vallée (parcours « Réalisation d'applications : conception, développement, validation », CFA partenaire : CFA Descartes), début en septembre 2027, fin en août 2028.
-- Rythme indiqué par l'IUT : une semaine à l'IUT, une semaine en entreprise (à confirmer avec la note de l'IUT si Yasin l'a fournie ; ne jamais inventer un autre rythme).
-- Missions visées : développement d'applications (web, PHP, Java, Python), data et bases de données, ou administration systèmes et réseaux / DevOps quand le poste comporte une part de développement (le parcours est orienté développement d'applications).
+- Rythme : selon le planning annuel fixé par l'IUT (le site de l'IUT indique une semaine à l'IUT, une semaine en entreprise). Ne jamais inventer un autre rythme.
+- Missions : OBLIGATOIREMENT en lien avec le parcours développement (règle de l'IUT, voir MEMOIRE.md) : développeur web, logiciel ou applications, data avec développement, DevOps orienté développement, tests et intégration continue. Pas de poste purement réseau, support ou technicien.
 - Phrase type : « Je recherche une alternance (contrat d'apprentissage) d'un an pour ma 3e année de BUT Informatique, à partir de septembre 2027, au rythme d'une semaine à l'IUT et d'une semaine en entreprise. »
 - Offres acceptées : alternance ou apprentissage Bac+3 / BUT / Licence, rentrée 2027, en Île-de-France. Exclure : contrats de 2 ou 3 ans qui exigent d'être en 1re ou 2e année, offres réservées aux Bac+4/5, écoles qui publient de fausses offres pour recruter des élèves.
 - Dans `_outils/candidatures.json`, ajouter `"type": "alternance"` : `build.py` affiche alors « Alternance, 1 an (BUT3) », « Septembre 2027 - août 2028 » et « BUT Informatique, 3e année en alternance » (surcharge possible avec `duree`, `periode`, `formation`). Le slug se termine par `-alternance` si l'entreprise a déjà une page de stage.
