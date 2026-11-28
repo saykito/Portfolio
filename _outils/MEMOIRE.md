@@ -33,3 +33,4 @@ Ce fichier garde les consignes de Yasin et les règles de l'IUT. La tâche quoti
 ## Précisions de Yasin (journal)
 - 28/11/2026 : tâche quotidienne, stage BUT2 et alternance BUT3, la qualité avant la quantité, numéros à appeler et lieux où se déplacer, brouillons Gmail uniquement (pas d'envoi automatique).
 - 28/11/2026 : pas de mail le samedi ni le dimanche. Le week-end, la tâche cherche et prépare les pages, mais ne crée aucun brouillon de candidature ni de relance ; les pistes par mail trouvées le week-end ont leur brouillon créé le lundi matin. Les appels sont proposés pour le lundi.
+- 28/11/2026 : un CV adapté à chaque candidature, selon la catégorie du poste (dev, dev-alternance, data, reseaux, technicien) et l'entreprise, généré par `_outils/cv.py --slug <slug>`. Pour l'alternance BUT3, toujours le CV dev-alternance adapté.

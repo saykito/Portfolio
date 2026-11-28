@@ -209,6 +209,9 @@ ICON = {
 def page(slug, c):
     A = "../assets/"
     cvpdf = f"../../cv-yasin-boukraa-{c['cv']}.pdf"
+    cvimg = f"{A}cv-{c['cv']}.png"
+    if os.path.exists(os.path.join(ROOT, "candidature", slug, f"cv-yasin-boukraa-{slug}.pdf")):
+        cvpdf, cvimg = f"cv-yasin-boukraa-{slug}.pdf", "cv.png"  # CV adapté, généré par _outils/cv.py --slug
     match = "".join(f"""<div class="m brk rv"><div class="m-n">0{i+1} / 0{len(c['match'])}</div><h3>{E(t)}</h3>
 <p class="you">{E(them)}</p><p>{E(me)}</p></div>""" for i, (t, them, me) in enumerate(c["match"]))
     pjs = ""
@@ -310,7 +313,7 @@ def page(slug, c):
 <div class="lbl rv">04 <em>/ Curriculum vitae</em></div>
 <h2 class="rv">Mon CV.</h2>
 <div class="cvw">
-<a class="cvimg rv" href="{cvpdf}" target="_blank" rel="noopener"><img src="{A}cv-{c['cv']}.png" alt="CV de Yasin Boukraa" loading="lazy"></a>
+<a class="cvimg rv" href="{cvpdf}" target="_blank" rel="noopener"><img src="{cvimg}" alt="CV de Yasin Boukraa" loading="lazy"></a>
 <div class="side rv">
 <a class="btn p" href="{cvpdf}" download>{ICON['dl']}Télécharger le CV</a>
 <a class="btn" href="https://saykito.github.io/Portfolio/">{ICON['web']}Portfolio complet</a>

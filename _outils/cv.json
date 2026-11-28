@@ -1,0 +1,213 @@
+{
+  "_doc": "Contenu des CV de Yasin. cv.py génère un CV par catégorie (racine du dépôt : cv-yasin-boukraa-<categorie>.pdf) et un CV adapté par candidature (candidature/<slug>/cv-yasin-boukraa-<slug>.pdf). Ne jamais ajouter : Active Directory, GPO, Microsoft 365, sauvegardes, firewall, pare-feu.",
+  "contact": [
+    "Paris",
+    "yasin.boukraa0@gmail.com",
+    "07 69 08 68 12",
+    "Permis B",
+    "Véhiculé"
+  ],
+  "liens": [
+    "github.com/saykito",
+    "linkedin.com/in/yasin-b-444716261",
+    "saykito.github.io/Portfolio"
+  ],
+  "formation": [
+    {
+      "t": "BUT Informatique",
+      "o": "IUT de Marne-la-Vallée, Université Gustave Eiffel",
+      "d": "2025 à 2028",
+      "x": "1re année validée, 2e année en cours. Parcours Réalisation d'applications : conception, développement, validation."
+    },
+    {
+      "t": "Baccalauréat général",
+      "o": "spécialités Mathématiques et Physique-Chimie, Lycée Cned",
+      "d": "2025",
+      "x": ""
+    }
+  ],
+  "projets": {
+    "bdd": {
+      "t": "SAE BDD : gestion d'un cimetière communal",
+      "tech": "PostgreSQL, SQL, PHP",
+      "d": "2026",
+      "x": "Conception de la base (MCD, MLD, 12 tables) et de l'application web en PHP avec PDO : concessions, inhumations, contacts, authentification et rôles, statistiques."
+    },
+    "old": {
+      "t": "OLDating, en équipe",
+      "tech": "PHP MVC, PostgreSQL, HTML, CSS, JS",
+      "d": "2026",
+      "x": "Application web de rencontres amicales pour seniors : profils, messagerie, agenda, espace administrateur. Migration de la base de MySQL vers PostgreSQL."
+    },
+    "java": {
+      "t": "SAE Java : jeu de gestion",
+      "tech": "Java, JavaFX",
+      "d": "2026",
+      "x": "Gestion de ressources, événements aléatoires, personnages aux actions spécifiques, en programmation orientée objet."
+    },
+    "graph": {
+      "t": "SAE Graphes : automates finis",
+      "tech": "Python",
+      "d": "2026",
+      "x": "Déterminisation, complémentation, produit d'automates et minimisation."
+    },
+    "boggle": {
+      "t": "SAE S3 : plateforme de Boggle en ligne",
+      "tech": "C, base de données, serveur web",
+      "d": "2026 - 2027",
+      "x": "Projet en cours en C : dictionnaire, base de données et serveur web pour une plateforme de Boggle en ligne."
+    },
+    "wall": {
+      "t": "WALL IS YOU",
+      "tech": "Python",
+      "d": "2025",
+      "x": "Jeu de puzzle inspiré de Baba Is You : logique sur grille, enregistrement des parties, menus."
+    },
+    "msm": {
+      "t": "Site du Mont Saint-Michel",
+      "tech": "HTML, CSS, JS, Figma",
+      "d": "2025",
+      "x": "Site sur ce patrimoine de l'UNESCO : persona, maquettes Figma, puis intégration en HTML, CSS et JavaScript."
+    },
+    "net": {
+      "t": "Infrastructure réseau et DHCP",
+      "tech": "Linux, DHCP, routage",
+      "d": "2025",
+      "x": "Mise en place d'un réseau avec postes clients, routeur et serveur DHCP : adressage IP dynamique, configuration des équipements, diagnostic des pannes."
+    },
+    "boot": {
+      "t": "Dual boot Debian et Windows",
+      "tech": "Debian, Windows",
+      "d": "2025",
+      "x": "Partitionnement du disque, installation des deux systèmes, gestion des utilisateurs sous Debian, rapport technique et soutenance."
+    }
+  },
+  "experience": {
+    "t": "Responsable de la gestion locative saisonnière",
+    "o": "Djerba Sans Vis-à-Vis",
+    "d": "Depuis 2023, en saison",
+    "x": {
+      "defaut": "Location de villas en parallèle des études : réservations et planning d'occupation, coordination des équipes sur place (ménage, entretien, accueil), réponse aux demandes et litiges clients, suivi administratif des contrats.",
+      "technicien": "Contact direct avec les clients : accueil, réponse aux demandes, gestion des réclamations et résolution des problèmes sur place. Coordination des équipes (ménage, entretien, accueil), planning des réservations et suivi administratif des contrats."
+    }
+  },
+  "competences": {
+    "Développement": "PHP (PDO, MVC), Java (JavaFX), Python, C, HTML / CSS / JavaScript, programmation orientée objet",
+    "Données": "SQL, PostgreSQL, MySQL, modélisation MCD / MLD",
+    "Méthodes et outils": "Git, GitHub, Scrum, VS Code, IntelliJ, Eclipse, Figma",
+    "Réseaux": "Adressage IP, DHCP, DNS, routage, VLAN, Cisco Packet Tracer, Wireshark, diagnostic (ping, traceroute, ipconfig)",
+    "Systèmes": "Linux (Debian), Bash, SSH, Apache, machines virtuelles (VirtualBox, VMware)",
+    "Systèmes et postes": "Installation de postes Windows et Linux (Debian), comptes utilisateurs, Bash, SSH, Apache, machines virtuelles (VirtualBox, VMware)",
+    "Qualités": "Relation client, résolution de problèmes, organisation, travail en équipe, envie d'apprendre",
+    "Langues": "Français (natif), arabe (courant), anglais (courant), allemand (intermédiaire)",
+    "Centres d'intérêt": "Football, jiu-jitsu brésilien, voyages (Turquie, Indonésie, Angleterre)"
+  },
+  "categories": {
+    "dev": {
+      "titre": "Étudiant en 2e année de BUT Informatique, recherche un stage en développement d'applications",
+      "accroche": "Étudiant à l'IUT de Marne-la-Vallée, j'aime construire des applications de bout en bout, de la base de données à l'interface : application web PHP et PostgreSQL, application MVC en équipe, jeu en Java. Je recherche un stage de développement de 2 mois minimum, débutant en avril 2027 jusqu'à fin août 2027.",
+      "projets": [
+        "bdd",
+        "old",
+        "java",
+        "boggle",
+        "graph",
+        "msm",
+        "wall"
+      ],
+      "competences": [
+        "Développement",
+        "Données",
+        "Méthodes et outils",
+        "Systèmes",
+        "Langues",
+        "Centres d'intérêt"
+      ]
+    },
+    "dev-alternance": {
+      "titre": "Étudiant en BUT Informatique, recherche une alternance de développeur pour sa 3e année",
+      "accroche": "Étudiant à l'IUT de Marne-la-Vallée, j'aime construire des applications de bout en bout, de la base de données à l'interface. Je recherche une alternance (contrat d'apprentissage) de développeur d'un an pour ma 3e année de BUT, de septembre 2027 à août 2028, au rythme d'une semaine à l'IUT et d'une semaine en entreprise.",
+      "projets": [
+        "bdd",
+        "old",
+        "java",
+        "boggle",
+        "graph",
+        "msm",
+        "wall"
+      ],
+      "competences": [
+        "Développement",
+        "Données",
+        "Méthodes et outils",
+        "Systèmes",
+        "Langues",
+        "Centres d'intérêt"
+      ]
+    },
+    "data": {
+      "titre": "Étudiant en 2e année de BUT Informatique, recherche un stage en data",
+      "accroche": "Étudiant à l'IUT de Marne-la-Vallée. J'ai conçu une base PostgreSQL de bout en bout (modélisation, requêtes, application) et je programme en Python. Je cherche un stage en data ou en bases de données de 2 mois minimum, entre avril et fin août 2027.",
+      "projets": [
+        "bdd",
+        "graph",
+        "net",
+        "old",
+        "java",
+        "boot",
+        "wall"
+      ],
+      "competences": [
+        "Données",
+        "Réseaux",
+        "Systèmes",
+        "Développement",
+        "Méthodes et outils",
+        "Langues",
+        "Centres d'intérêt"
+      ]
+    },
+    "reseaux": {
+      "titre": "Étudiant en 2e année de BUT Informatique, recherche un stage en réseaux et systèmes",
+      "accroche": "Étudiant en BUT Informatique à l'IUT de Marne-la-Vallée, formé à la programmation et aux réseaux, j'ai eu un vrai coup de cœur pour les réseaux. Je recherche un stage en systèmes et réseaux de 2 mois minimum, à partir d'avril 2027 et jusqu'au 31 août 2027 au plus tard.",
+      "projets": [
+        "net",
+        "boot",
+        "bdd",
+        "graph",
+        "old",
+        "java"
+      ],
+      "competences": [
+        "Réseaux",
+        "Systèmes",
+        "Données",
+        "Développement",
+        "Méthodes et outils",
+        "Langues",
+        "Centres d'intérêt"
+      ]
+    },
+    "technicien": {
+      "titre": "Étudiant en 2e année de BUT Informatique, recherche un stage de technicien systèmes et réseaux",
+      "accroche": "Étudiant à l'IUT de Marne-la-Vallée, motivé et curieux. En projet, j'ai installé des postes Windows et Linux, mis en place un réseau avec routeur et serveur DHCP, et diagnostiqué des pannes. Je veux apprendre le métier de technicien : support aux utilisateurs, maintenance du parc, interventions chez les clients. Je recherche un stage de 2 mois minimum, débutant en avril 2027 jusqu'à fin août 2027.",
+      "projets": [
+        "net",
+        "boot",
+        "bdd",
+        "old",
+        "java"
+      ],
+      "competences": [
+        "Réseaux",
+        "Systèmes et postes",
+        "Données",
+        "Développement",
+        "Qualités",
+        "Langues",
+        "Centres d'intérêt"
+      ],
+      "experience": "technicien"
+    }
+  }
+}

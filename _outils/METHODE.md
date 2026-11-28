@@ -36,12 +36,13 @@ Lire d'abord `_outils/MEMOIRE.md` : consignes de Yasin et règles de l'IUT, qui 
 
 ## Pour chaque cible
 1. Ajouter une entrée dans `_outils/candidatures.json` (même structure que les existantes) :
-   `name`, `poste`, `lieu` (ville des locaux de l'entreprise), `cv` (`technicien` | `reseaux` | `data`),
+   `name`, `poste`, `lieu` (ville des locaux de l'entreprise), `cv` (`dev` | `dev-alternance` | `data` | `reseaux` | `technicien`),
    `lettre_pdf` (`lettre-yasin-boukraa-<slug>.pdf`), `objet`, `match` (3 triplets : titre, ce que fait l'entreprise, ce que Yasin sait faire),
-   `apprendre`, `projets` (3 parmi net, boot, bdd, old, java, graph), `paras` (4 paragraphes de lettre), `date` (date du jour, ex. « 21 octobre 2026 »).
+   `apprendre`, `projets` (3 parmi net, boot, bdd, old, java, graph : projets illustrés de la page), `paras` (4 paragraphes de lettre), `date` (date du jour, ex. « 21 octobre 2026 »).
    Optionnel : `hello`, `ref`, `chez`, `att` pour les tournures (voir Mission Locale).
-   Choix du CV : technicien = support/systèmes et réseaux généraliste ; reseaux = orienté réseau/infra ; data = données/BDD.
-2. Lancer `python3 _outils/build.py <slug>` : génère `candidature/<slug>/index.html` et la lettre PDF (vérifier « lettre sur 1 page »).
+   Choix du CV (catégorie du poste, clé `cv`) : dev = stage de développement (web, applications, tests, outils internes) ; dev-alternance = alternance de développeur BUT3 ; data = données/BDD ; reseaux = orienté réseau/infra ; technicien = support/systèmes et réseaux généraliste.
+   CV ADAPTÉ À CHAQUE ENTREPRISE (obligatoire depuis le 28/11/2026) : ajouter dans l'entrée `cv_titre` (sous-titre qui nomme le poste visé, par exemple « Étudiant en 2e année de BUT Informatique, recherche un stage de développeur PHP chez X »), `cv_accroche` (3 phrases maximum : ce que fait l'entreprise qui intéresse Yasin, ses projets les plus proches de l'offre, la période ou le rythme) et, si utile, `cv_projets` (ordre des projets, clés de `_outils/cv.json` : bdd, old, java, boggle, graph, msm, wall, net, boot ; 5 à 7 projets). Ne jamais ajouter de compétence absente de `_outils/cv.json`.
+2. Lancer `python3 _outils/cv.py --slug <slug>` (CV adapté : `candidature/<slug>/cv-yasin-boukraa-<slug>.pdf`, vérifie qu'il tient sur 1 page et qu'aucun terme interdit n'y figure), PUIS `python3 _outils/build.py <slug>` : génère `candidature/<slug>/index.html` (qui pointe vers le CV adapté) et la lettre PDF (vérifier « lettre sur 1 page »). Le CV joint au brouillon Gmail ou téléversé sur un portail est ce CV adapté.
 3. Commit + push sur `main`. Page en ligne : `https://saykito.github.io/Portfolio/candidature/<slug>/` (vérifier qu'elle répond).
 4. Si l'entreprise a une adresse mail : brouillon Gmail sur le modèle ci-dessous. Si c'est un formulaire ou le portail carrières d'un grand groupe (cas le plus fréquent chez Orange, SNCF, Renault, Thales, etc.) : noter « Portail » dans la colonne Mode du suivi avec le lien direct de l'offre, préparer le message à coller et la liste des fichiers, et envoyer directement à Yasin dans la conversation (SendUserFile) les PDF à téléverser : le CV choisi (`cv-yasin-boukraa-<cv>.pdf` à la racine) et la lettre (`candidature/<slug>/<lettre_pdf>`).
 5. Mettre à jour le doc de suivi (ligne du tableau + section avec mail et lettre).
