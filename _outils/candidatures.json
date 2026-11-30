@@ -1332,5 +1332,55 @@
    "Étudier à Marne-la-Vallée, à quelques kilomètres de Tournan-en-Brie, et rejoindre un groupe industriel seine-et-marnais me motive beaucoup. Je serais heureux d'en parler avec vous lors d'un entretien."
   ],
   "date": "19 novembre 2026"
+ },
+ "thales-limours": {
+  "name": "Thales",
+  "ref": "Thales",
+  "chez": "chez Thales à Limours",
+  "poste": "Stage développement outils web",
+  "lieu": "Limours (91)",
+  "cv": "dev",
+  "lettre_pdf": "lettre-yasin-boukraa-thales-limours.pdf",
+  "objet": "Candidature : stage développement outils web, réf. R0343700 (avril à août 2027)",
+  "match": [
+   [
+    "Développement web PHP",
+    "Votre offre demande des compétences en PHP, HTML et JavaScript pour faire évoluer l'outil web de gestion des maintenances planifiées.",
+    "J'ai développé deux applications PHP sur PostgreSQL : la gestion d'un cimetière communal (PDO, 12 tables) et OLDating, une application en architecture MVC réalisée en équipe."
+   ],
+   [
+    "Reprendre un projet existant",
+    "Le stage commence par la prise en main d'un cahier des charges déjà établi et d'un développement initialisé.",
+    "Sur OLDating, j'ai repris une base de code d'équipe et participé à la migration de MySQL vers PostgreSQL, avec Git pour suivre les changements."
+   ],
+   [
+    "Tests et utilisateurs",
+    "Vous attendez un cahier de tests, la mise en production et le support aux utilisateurs.",
+    "Responsable de gestion locative (2023 - 2025) : écoute des clients, explications claires et résolution de problèmes sur place."
+   ]
+  ],
+  "apprendre": "la conduite d'un outil web jusqu'à sa mise en production dans un grand groupe, avec un cahier de tests et le retour des utilisateurs.",
+  "projets": [
+   "bdd",
+   "old",
+   "java"
+  ],
+  "paras": [
+   "Étudiant en 2e année de BUT Informatique à l'IUT de Marne-la-Vallée, parcours développement d'applications, je vous adresse ma candidature pour votre offre de stage de développement d'outils web (réf. R0343700) au sein du service Moyens d'essais du site Thales de Limours. Je recherche un stage de 2 mois minimum, débutant en avril 2027 jusqu'à fin août 2027, et je suis disponible pour les 3 mois minimum de votre offre.",
+   "Votre offre porte sur l'outil web qui gère les maintenances planifiées des moyens communs de qualification des radars, en PHP, HTML et JavaScript. J'ai développé en PHP la gestion d'un cimetière communal sur une base PostgreSQL de 12 tables avec PDO, et OLDating, une application PHP en architecture MVC réalisée en équipe, que nous avons fait passer de MySQL à PostgreSQL. J'ai aussi codé un jeu de gestion en Java avec JavaFX.",
+   "Je n'ai pas encore mené un outil jusqu'à sa mise en production en entreprise, avec un cahier de tests et le support aux utilisateurs : c'est ce que je viens apprendre auprès de votre équipe. Depuis 2023, je gère des locations de villas en saison, ce qui m'a appris à écouter un client, à expliquer simplement et à régler un problème sur place. Je suis titulaire du permis B et véhiculé, ce qui me permet de rejoindre facilement le site de Limours.",
+   "Contribuer à un outil utilisé chaque jour par les équipes d'essais radar de Thales me motive beaucoup, et je serais heureux de poursuivre ensuite en alternance pour ma 3e année de BUT si l'occasion se présente. Je serais ravi d'en parler avec vous lors d'un entretien."
+  ],
+  "date": "30 novembre 2026",
+  "cv_titre": "Étudiant en 2e année de BUT Informatique, recherche un stage de développement d'outils web (PHP, HTML, JavaScript) chez Thales à Limours",
+  "cv_accroche": "L'outil web de gestion des maintenances du service Moyens d'essais de Thales correspond exactement à ce que je sais faire : du PHP, du HTML et du JavaScript sur une base de données. J'ai développé deux applications PHP sur PostgreSQL, dont OLDating en architecture MVC et en équipe. Disponible pour un stage de 3 mois ou plus entre avril et fin août 2027.",
+  "cv_projets": [
+   "bdd",
+   "old",
+   "msm",
+   "java",
+   "graph",
+   "boggle"
+  ]
  }
 }

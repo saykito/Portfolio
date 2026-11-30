@@ -1,5 +1,5 @@
 {
- "maj": "26/11/2026",
+ "maj": "30/11/2026",
  "drive_file_id": "1YmmzHb8lhMU_8OPkgO3EAZd-bAupLOtnasm44iQfXh8",
  "lignes": [
   [
@@ -328,7 +328,7 @@
    "Envoyée",
    "Vérification d'expéditeur SpamRock demandée par l'antispam Xefi",
    "16/11/2026",
-   "Vérifier que le lien SpamRock du 16/11 a bien été validé (sinon renvoyer le mail) ; relancer à partir du 30/11",
+   "Brouillon de relance prêt (30/11) ; vérifier aussi que le lien SpamRock du 16/11 a bien été validé",
    "rcb-informatique",
    "01 30 49 31 10 (page Stages)"
   ],
@@ -418,7 +418,7 @@
    "Envoyée",
    "Aucune réponse",
    "",
-   "Relancer à partir du 30/11",
+   "Brouillon de relance prêt (30/11)",
    "kincy",
    "09 71 09 00 00 (accueil)"
   ],
@@ -433,7 +433,7 @@
    "Envoyée",
    "Aucune réponse",
    "",
-   "Relancer à partir du 30/11",
+   "Brouillon de relance prêt (30/11)",
    "cyllene",
    "01 41 19 40 40 (standard)"
   ],
@@ -448,7 +448,7 @@
    "Envoyée",
    "Aucune réponse",
    "",
-   "Relancer à partir du 30/11",
+   "Brouillon de relance prêt (30/11)",
    "networkit",
    "07 55 63 99 29 (numéro du site, titulaire non précisé)"
   ],
@@ -463,7 +463,7 @@
    "Envoyée",
    "Accusé de réception automatique",
    "16/11/2026",
-   "Relancer à partir du 30/11",
+   "Brouillon de relance prêt (30/11)",
    "kremlin-bicetre",
    ""
   ],
@@ -526,6 +526,21 @@
    "Appeler le siège pour savoir si la candidature est encore à l'étude (au plus tard le 04/12)",
    "groupe-poisson",
    "01 64 42 59 50 (standard du siège)"
+  ],
+  [
+   "Thales",
+   "Limours (91)",
+   "Stage, grand groupe (défense, radars)",
+   "Dev",
+   "Portail",
+   "Offre « STAGE - Développement outils WEB - H/F » réf. R0343700 (28/10/2026, mise à jour le 23/11/2026) : chercher R0343700 sur https://careers.thalesgroup.com/fr/fr",
+   "",
+   "À remplir",
+   "",
+   "",
+   "Postuler sur le portail Thales avec le CV adapté et la lettre",
+   "thales-limours",
+   ""
   ]
  ]
 }
