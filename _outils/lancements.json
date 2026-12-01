@@ -1,9 +1,90 @@
 [
- {"date": "2026-11-09", "heure": "9h57", "declenchement": "Lancé à la demande", "statut": "Réussi", "duree_min": 20, "entreprises": 5, "pages": 5, "brouillons": 5, "relances": 0},
- {"date": "2026-11-16", "heure": "7h56", "declenchement": "Automatique", "statut": "Réussi", "duree_min": 40, "entreprises": 5, "pages": 5, "brouillons": 4, "relances": 7},
- {"date": "2026-11-19", "heure": "7h56", "declenchement": "Automatique", "statut": "Réussi", "duree_min": 35, "entreprises": 4, "pages": 4, "brouillons": 0, "relances": 0},
- {"date": "2026-11-23", "heure": "7h56", "declenchement": "Automatique", "statut": "Réussi", "duree_min": 45, "entreprises": 0, "pages": 0, "brouillons": 0, "relances": 2},
- {"date": "2026-11-26", "heure": "7h56", "declenchement": "Automatique", "statut": "Réussi", "duree_min": 45, "entreprises": 0, "pages": 0, "brouillons": 0, "relances": 0},
- {"date": "2026-11-29", "heure": "7h56", "declenchement": "Automatique", "statut": "Réussi", "duree_min": 20, "entreprises": 0, "pages": 0, "brouillons": 0, "relances": 0},
- {"date": "2026-11-30", "heure": "7h56", "declenchement": "Automatique", "statut": "Réussi", "duree_min": 60, "entreprises": 1, "pages": 1, "brouillons": 0, "relances": 5}
+ {
+  "date": "2026-11-09",
+  "heure": "9h57",
+  "declenchement": "Lancé à la demande",
+  "statut": "Réussi",
+  "duree_min": 20,
+  "entreprises": 5,
+  "pages": 5,
+  "brouillons": 5,
+  "relances": 0
+ },
+ {
+  "date": "2026-11-16",
+  "heure": "7h56",
+  "declenchement": "Automatique",
+  "statut": "Réussi",
+  "duree_min": 40,
+  "entreprises": 5,
+  "pages": 5,
+  "brouillons": 4,
+  "relances": 7
+ },
+ {
+  "date": "2026-11-19",
+  "heure": "7h56",
+  "declenchement": "Automatique",
+  "statut": "Réussi",
+  "duree_min": 35,
+  "entreprises": 4,
+  "pages": 4,
+  "brouillons": 0,
+  "relances": 0
+ },
+ {
+  "date": "2026-11-23",
+  "heure": "7h56",
+  "declenchement": "Automatique",
+  "statut": "Réussi",
+  "duree_min": 45,
+  "entreprises": 0,
+  "pages": 0,
+  "brouillons": 0,
+  "relances": 2
+ },
+ {
+  "date": "2026-11-26",
+  "heure": "7h56",
+  "declenchement": "Automatique",
+  "statut": "Réussi",
+  "duree_min": 45,
+  "entreprises": 0,
+  "pages": 0,
+  "brouillons": 0,
+  "relances": 0
+ },
+ {
+  "date": "2026-11-29",
+  "heure": "7h56",
+  "declenchement": "Automatique",
+  "statut": "Réussi",
+  "duree_min": 20,
+  "entreprises": 0,
+  "pages": 0,
+  "brouillons": 0,
+  "relances": 0
+ },
+ {
+  "date": "2026-11-30",
+  "heure": "7h56",
+  "declenchement": "Automatique",
+  "statut": "Réussi",
+  "duree_min": 60,
+  "entreprises": 1,
+  "pages": 1,
+  "brouillons": 0,
+  "relances": 5
+ },
+ {
+  "date": "2026-12-01",
+  "heure": "7h56",
+  "declenchement": "Automatique",
+  "statut": "Réussi",
+  "duree_min": 40,
+  "entreprises": 0,
+  "pages": 0,
+  "brouillons": 0,
+  "relances": 1
+ }
 ]
