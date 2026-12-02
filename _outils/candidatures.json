@@ -1382,5 +1382,56 @@
    "graph",
    "boggle"
   ]
+ },
+ "safran-corbeil": {
+  "name": "Safran Aircraft Engines",
+  "ref": "Safran",
+  "chez": "chez Safran Aircraft Engines à Corbeil-Essonnes",
+  "poste": "Stage data analyst, automatisation supply chain",
+  "lieu": "Corbeil-Essonnes (91)",
+  "cv": "data",
+  "lettre_pdf": "lettre-yasin-boukraa-safran-corbeil.pdf",
+  "objet": "Candidature : stage Bac+2 data analyst, automatisation supply chain, réf. 2026-189464 (avril à août 2027)",
+  "match": [
+   [
+    "Analyse du besoin et cahier des charges",
+    "Votre offre commence par le recueil des attentes des équipes Supply Chain et la rédaction du cahier des charges fonctionnel et technique.",
+    "Pour la SAE BDD, j'ai traduit le fonctionnement d'un cimetière communal en modèle de données (MCD, MLD, 12 tables) avant de développer l'application."
+   ],
+   [
+    "Automatiser avec les données",
+    "Le stage consiste à proposer, développer et mettre en œuvre une solution d'automatisation.",
+    "Je programme en Python (automates finis, jeu WALL IS YOU) et j'écris des requêtes SQL sur PostgreSQL ; sur OLDating, nous avons migré une base de MySQL vers PostgreSQL."
+   ],
+   [
+    "Tests, mise en service et documentation",
+    "Vous attendez des tests fonctionnels et techniques, la validation avec les métiers et une documentation utilisateur.",
+    "Chaque SAE se termine par des tests, un rapport et une soutenance ; responsable de gestion locative (2023 - 2025), j'ai l'habitude d'expliquer simplement à des utilisateurs."
+   ]
+  ],
+  "apprendre": "l'automatisation d'un processus réel de supply chain dans un grand groupe industriel, du besoin des utilisateurs jusqu'à la mise en service.",
+  "projets": [
+   "bdd",
+   "graph",
+   "old"
+  ],
+  "paras": [
+   "Étudiant en 2e année de BUT Informatique à l'IUT de Marne-la-Vallée, parcours développement d'applications, je vous adresse ma candidature pour votre offre de stage Bac+2 de data analyst en automatisation de la supply chain (réf. 2026-189464) sur le site de Corbeil-Essonnes. Je recherche un stage de 2 mois minimum, débutant en avril 2027 jusqu'à fin août 2027, et la durée de 3 mois de votre offre me convient tout à fait.",
+   "Votre offre suit un vrai projet de bout en bout : recueil du besoin, cahier des charges, développement de la solution d'automatisation, tests et mise en service. Pour la SAE BDD, j'ai conçu une base PostgreSQL de 12 tables à partir du besoin d'une commune, puis l'application web en PHP avec PDO. Sur OLDating, application réalisée en équipe, nous avons migré la base de MySQL vers PostgreSQL. Je programme aussi en Python, par exemple pour la déterminisation et la minimisation d'automates finis.",
+   "Je ne connais pas encore les données d'une supply chain industrielle : c'est ce que je viens apprendre auprès du Data Analyst de votre service. Depuis 2023, je gère des locations de villas en saison, ce qui m'a appris à écouter un client, à expliquer simplement et à régler un problème concret. Je suis titulaire du permis B et véhiculé, ce qui me permet de rejoindre facilement le site de Corbeil-Essonnes.",
+   "Contribuer à l'efficacité de la production des moteurs Safran me motive beaucoup, et je serais heureux de poursuivre ensuite en alternance pour ma 3e année de BUT si l'occasion se présente. Je serais ravi d'en parler avec vous lors d'un entretien."
+  ],
+  "date": "2 décembre 2026",
+  "cv_titre": "Étudiant en 2e année de BUT Informatique, recherche un stage Bac+2 de data analyst en automatisation supply chain chez Safran Aircraft Engines",
+  "cv_accroche": "Votre stage d'automatisation de la supply chain à Corbeil-Essonnes va du besoin des utilisateurs jusqu'à la mise en service, comme mes projets. J'ai conçu une base PostgreSQL de 12 tables et son application PHP, migré une base de MySQL vers PostgreSQL en équipe, et je programme en Python. Disponible pour un stage de 3 mois entre avril et fin août 2027.",
+  "cv_projets": [
+   "bdd",
+   "old",
+   "graph",
+   "boggle",
+   "wall",
+   "java",
+   "msm"
+  ]
  }
 }
