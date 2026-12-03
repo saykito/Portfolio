@@ -1433,5 +1433,56 @@
    "java",
    "msm"
   ]
+ },
+ "weiss-technik": {
+  "name": "Weiss Technik France",
+  "ref": "Weiss Technik",
+  "chez": "chez Weiss Technik France à Éragny",
+  "poste": "Stage développeur web et mobile",
+  "lieu": "Éragny (95)",
+  "cv": "dev",
+  "lettre_pdf": "lettre-yasin-boukraa-weiss-technik.pdf",
+  "objet": "Candidature : stage développeur web et mobile (avril à août 2027)",
+  "match": [
+   [
+    "Back-end PHP et Java",
+    "Votre offre demande de développer des sites et des applications web, avec un back-end en PHP et/ou Java et une base de données SQL.",
+    "J'ai développé deux applications PHP sur PostgreSQL : la gestion d'un cimetière communal (PDO, 12 tables, rôles et authentification) et OLDating, en architecture MVC et en équipe. J'ai aussi codé un jeu de gestion en Java avec JavaFX."
+   ],
+   [
+    "Front-end et outils internes",
+    "Le stage relie des interfaces web aux systèmes internes de l'entreprise, avec la gestion des droits, les tests et la documentation.",
+    "J'ai intégré un site en HTML, CSS et JavaScript à partir de maquettes Figma, et géré des rôles utilisateurs dans mes applications PHP. Je versionne mon code avec Git."
+   ],
+   [
+    "Curiosité pour l'IA et Linux",
+    "Une part du stage porte sur un assistant IA hébergé sur un serveur interne ; Python et Linux sont un atout.",
+    "Je code en Python (automates finis, jeu WALL IS YOU) et j'utilise Linux Debian, Bash et SSH. Le déploiement d'un assistant IA est ce que je viens apprendre."
+   ]
+  ],
+  "apprendre": "le développement d'applications web et mobiles reliées aux systèmes internes d'une entreprise industrielle, et le déploiement d'un assistant IA sur un serveur.",
+  "projets": [
+   "bdd",
+   "old",
+   "java"
+  ],
+  "paras": [
+   "Étudiant en 2e année de BUT Informatique à l'IUT de Marne-la-Vallée, parcours développement d'applications, je vous adresse ma candidature pour votre offre de stage de développeur web et mobile au sein du département IT de Weiss Technik France à Éragny. Je recherche un stage de 2 mois minimum, débutant en avril 2027 jusqu'à fin août 2027.",
+   "Votre offre correspond aux langages que je pratique le plus : PHP, Java, SQL, HTML, CSS et JavaScript. J'ai développé en PHP la gestion d'un cimetière communal sur une base PostgreSQL de 12 tables avec PDO, avec authentification et rôles, et OLDating, une application PHP en architecture MVC réalisée en équipe, que nous avons fait passer de MySQL à PostgreSQL. J'ai aussi codé un jeu de gestion en Java avec JavaFX, je programme en Python et je travaille sous Linux Debian.",
+   "Je n'ai pas encore développé d'application mobile ni déployé un assistant IA sur un serveur : c'est ce que je viens apprendre auprès de votre Responsable IT. Depuis 2023, je gère des locations de villas en saison, ce qui m'a appris à écouter un besoin et à régler un problème sur place. Je suis titulaire du permis B et véhiculé, ce qui me permet de rejoindre facilement votre site d'Éragny.",
+   "Développer des outils utilisés chaque jour par les équipes d'un fabricant d'équipements de test me motive beaucoup, et je serais heureux de poursuivre ensuite en alternance pour ma 3e année de BUT, à partir de septembre 2027, si l'occasion se présente. Je serais ravi d'en parler avec vous lors d'un entretien."
+  ],
+  "date": "3 décembre 2026",
+  "cv_titre": "Étudiant en 2e année de BUT Informatique, recherche un stage de développeur web et mobile (PHP, Java, SQL) chez Weiss Technik France à Éragny",
+  "cv_accroche": "Le stage du département IT de Weiss Technik France correspond à ce que je sais faire : PHP, Java, SQL, HTML, CSS et JavaScript. J'ai développé deux applications PHP sur PostgreSQL, dont OLDating en architecture MVC et en équipe, et un jeu en Java avec JavaFX. Disponible pour un stage de 2 mois minimum entre avril et fin août 2027.",
+  "cv_projets": [
+   "bdd",
+   "old",
+   "java",
+   "msm",
+   "graph",
+   "boggle",
+   "boot"
+  ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "maj": "02/12/2026",
+ "maj": "03/12/2026",
  "drive_file_id": "1YmmzHb8lhMU_8OPkgO3EAZd-bAupLOtnasm44iQfXh8",
  "lignes": [
   [
@@ -176,9 +176,9 @@
    "recrutement@marneetgondoire.fr",
    "29/10/2026",
    "En cours",
-   "Candidature RETENUE (Claire Luce, référente DSI, 19/11) ; Yasin a confirmé le 20/11 et enverra les dates exactes",
-   "19/11/2026",
-   "Envoyer les dates exactes du stage dès que l'IUT confirme le calendrier, puis lancer la convention",
+   "Candidature RETENUE (Claire Luce, référente DSI, 19/11) ; relance envoyée le 02/12 ; réponse automatique : Claire Luce absente, de retour le jeudi 03/12",
+   "02/12/2026",
+   "Attendre la réponse de Claire Luce (de retour le 03/12) ; envoyer les dates exactes dès que l'IUT confirme le calendrier, puis lancer la convention",
    "marne-et-gondoire",
    "01 60 35 35 25 (Claire Luce, référente DSI)"
   ],
@@ -220,12 +220,12 @@
    "Mail",
    "stages@pontault-combault.fr",
    "29/10/2026",
-   "Envoyée",
-   "Aucune réponse",
-   "",
-   "Brouillon de relance prêt (01/12) ; délai d'un mois écoulé",
+   "En cours",
+   "Réponse à la relance (Virginie Leviste, DRH) : demande de stage en cours de traitement, retour par mail que l'issue soit positive ou négative",
+   "02/12/2026",
+   "Attendre le retour par mail (relancée le 01/12)",
    "pontault-combault",
-   "01 70 05 47 00 (standard, le matin)"
+   "01 70 05 48 64 (Virginie Leviste, accueil DRH) ; standard 01 70 05 47 00"
   ],
   [
    "Bruitparif",
@@ -520,10 +520,10 @@
    "Portail",
    "Offre « Stage - Informatique Support & Systèmes » (27/10/2026) sur HelloWork : https://www.hellowork.com/fr-fr/emplois/84838511.html",
    "20/11/2026",
-   "Envoyée",
-   "HelloWork : CV consulté le 20/11, puis offre retirée du site le 21/11 (pourvue ou close), aucune réponse du recruteur",
-   "21/11/2026",
-   "Appeler le siège pour savoir si la candidature est encore à l'étude (au plus tard le 04/12)",
+   "Refus",
+   "Groupe Poisson recrutera en alternance plutôt qu'en stage (nouvelle annonce alternance à venir)",
+   "01/12/2026",
+   "Aucune (plus besoin d'appeler le siège)",
    "groupe-poisson",
    "01 64 42 59 50 (standard du siège)"
   ],
@@ -549,13 +549,28 @@
    "Data",
    "Portail",
    "Offre « Stagiaire Data Analyst - Automatisation Supply Chain » réf. 2026-189464 (25/11/2026) : https://www.safran-group.com/fr/offres/france/corbeil-essonnes/stagiaire-data-analyst-automatisation-supply-chain-fh-189464",
+   "02/12/2026",
+   "Refus",
+   "Profil ne correspondant pas exactement aux critères (mail du portail Safran, le 02/12)",
+   "02/12/2026",
+   "Aucune",
+   "safran-corbeil",
+   "non trouvé"
+  ],
+  [
+   "Weiss Technik France",
+   "Éragny (95)",
+   "Stage, ETI industrielle (département IT)",
+   "Dev",
+   "Formulaire",
+   "Offre « Stagiaire Développeur Web & Mobile H/F » (19/11/2026), formulaire Teamtailor : https://weisstechnikfrance-1685692485.teamtailor.com/jobs/8766647-stagiaire-developpeur-web-mobile-h-f",
    "",
    "À remplir",
    "",
    "",
-   "Postuler sur le portail Safran avec le CV adapté et la lettre (avant le 09/12)",
-   "safran-corbeil",
-   ""
+   "Postuler via le formulaire Teamtailor avec le CV adapté et la lettre ; préciser la période avril à fin août 2027",
+   "weiss-technik",
+   "non trouvé"
   ]
  ]
 }
