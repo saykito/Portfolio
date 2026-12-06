@@ -1484,5 +1484,56 @@
    "boggle",
    "boot"
   ]
+ },
+ "bpce-si": {
+  "name": "BPCE Solutions informatiques",
+  "ref": "BPCE Solutions informatiques",
+  "chez": "chez BPCE Solutions informatiques à Paris",
+  "poste": "Stage développeur fullstack",
+  "lieu": "Paris",
+  "cv": "dev",
+  "lettre_pdf": "lettre-yasin-boukraa-bpce-si.pdf",
+  "objet": "Candidature : stage développeur fullstack de 3 mois (2027)",
+  "match": [
+   [
+    "Java côté back-end",
+    "Votre offre demande de développer de nouvelles fonctionnalités côté back et côté front, avec Java et Angular.",
+    "J'ai codé en Java un jeu de gestion de ressources avec une interface JavaFX (SAE Java, 2026), et je développe en PHP des applications reliées à une base PostgreSQL."
+   ],
+   [
+    "Front-end et applications web",
+    "Le stage porte sur une application qui gère le parc d'une quinzaine d'applications de l'équipe.",
+    "J'ai développé deux applications web complètes : la gestion d'un cimetière communal (PHP, PDO, 12 tables) et OLDating, en architecture MVC et en équipe. J'ai aussi intégré un site en HTML, CSS et JavaScript à partir de maquettes Figma."
+   ],
+   [
+    "Tests et déploiement",
+    "Vous attendez des tests opérationnels et une participation au déploiement de la nouvelle application.",
+    "Je versionne mon code avec Git, je travaille en équipe en méthode Scrum et j'utilise Linux Debian, Bash et SSH. Angular est ce que je viens apprendre."
+   ]
+  ],
+  "apprendre": "le développement fullstack d'une application métier dans le système d'information d'un grand groupe bancaire, avec Java et Angular, et les tests et le déploiement d'une nouvelle application.",
+  "projets": [
+   "java",
+   "old",
+   "bdd"
+  ],
+  "paras": [
+   "Étudiant en 2e année de BUT Informatique à l'IUT de Marne-la-Vallée, parcours développement d'applications, je vous adresse ma candidature pour votre offre de stage de développeur fullstack de 3 mois à Paris, au sein de BPCE Solutions informatiques. Je recherche un stage de 2 mois minimum, débutant en avril 2027 jusqu'à fin août 2027 : un stage de 3 mois dans cette période me convient parfaitement.",
+   "Votre offre porte sur le développement de nouvelles fonctionnalités côté back et côté front, en Java. J'ai codé en Java un jeu de gestion de ressources avec une interface JavaFX, et je développe des applications web : la gestion d'un cimetière communal en PHP avec PDO sur une base PostgreSQL de 12 tables, avec authentification et rôles, et OLDating, une application PHP en architecture MVC réalisée en équipe, que nous avons fait passer de MySQL à PostgreSQL. J'intègre aussi des interfaces en HTML, CSS et JavaScript, et je versionne mon code avec Git.",
+   "Je n'ai pas encore utilisé Angular : c'est ce que je viens apprendre, avec les tests et le déploiement d'une application utilisée par toute une équipe. Depuis 2023, je gère des locations de villas en saison, ce qui m'a appris à écouter un besoin, à être rigoureux et à travailler avec des interlocuteurs variés.",
+   "Contribuer à l'application qui suit une quinzaine d'applications du système d'information du Groupe BPCE me motive beaucoup, et je serais heureux de poursuivre ensuite en alternance pour ma 3e année de BUT, à partir de septembre 2027, si l'occasion se présente. Je serais ravi d'en parler avec vous lors d'un entretien."
+  ],
+  "date": "6 décembre 2026",
+  "cv_titre": "Étudiant en 2e année de BUT Informatique, recherche un stage de développeur fullstack (Java, web, SQL) de 3 mois chez BPCE Solutions informatiques à Paris",
+  "cv_accroche": "Le stage de développeur fullstack de BPCE Solutions informatiques correspond à ce que je pratique : Java, applications web et bases de données. J'ai codé un jeu en Java avec JavaFX et deux applications PHP sur PostgreSQL, dont OLDating en architecture MVC et en équipe. Disponible pour un stage de 3 mois entre avril et fin août 2027.",
+  "cv_projets": [
+   "java",
+   "old",
+   "bdd",
+   "msm",
+   "boggle",
+   "graph",
+   "boot"
+  ]
  }
 }
