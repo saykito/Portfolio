@@ -292,7 +292,7 @@ def page(slug, c):
 <article class="paper rv">
 <div class="hd"><div><b>Yasin Boukraa</b><br>Paris · 07 69 08 68 12<br>yasin.boukraa0@gmail.com</div><div>{E(c.get('att',"À l'attention de "+c['name']))}<br>Locaux : {E(c['lieu'])}<br>Paris, le {E(c.get('date','14 octobre 2026'))}</div></div>
 <p class="ob">Objet : {E(c['objet'])}</p>
-<p>Madame, Monsieur,</p>{paras}<p>{E(LETTRE_FIN)}</p><p class="sig">Yasin Boukraa</p>
+<p>{E(c.get('salut','Madame, Monsieur'))},</p>{paras}<p>{E(LETTRE_FIN.replace('Madame, Monsieur', c.get('salut','Madame, Monsieur')))}</p><p class="sig">Yasin Boukraa</p>
 </article>
 <div class="side rv">
 <a class="btn p" href="{E(c['lettre_pdf'])}" download>{ICON['dl']}Lettre en PDF</a>
@@ -346,8 +346,8 @@ def lettre_html(c):
     att = c.get("att", "À l'attention de " + c["name"])
     body = f"""<div class=p><div class=me><b>Yasin Boukraa</b><br>Paris<br>07 69 08 68 12<br>yasin.boukraa0@gmail.com<br>saykito.github.io/Portfolio</div>
 <div class=dest>{E(att)}<br>{E(c['lieu'])}</div><div class=date>Paris, le {E(c.get('date','14 octobre 2026'))}</div>
-<div class=obj>Objet : {E(c['objet'])}</div><p>Madame, Monsieur,</p>{''.join('<p>'+E(x)+'</p>' for x in c['paras'])}
-<p>{E(LETTRE_FIN)}</p><div class=sig>Yasin Boukraa</div></div>"""
+<div class=obj>Objet : {E(c['objet'])}</div><p>{E(c.get('salut','Madame, Monsieur'))},</p>{''.join('<p>'+E(x)+'</p>' for x in c['paras'])}
+<p>{E(LETTRE_FIN.replace('Madame, Monsieur', c.get('salut','Madame, Monsieur')))}</p><div class=sig>Yasin Boukraa</div></div>"""
     return f"<html><head><meta charset=utf-8><style>{LCSS}</style></head><body>{body}</body></html>"
 
 if __name__ == "__main__":

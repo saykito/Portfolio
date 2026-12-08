@@ -1535,5 +1535,61 @@
    "graph",
    "boot"
   ]
+ },
+ "emgcu-fissuration": {
+  "name": "Laboratoire EMGCU, Université Gustave Eiffel",
+  "ref": "Laboratoire EMGCU",
+  "hello": "Monsieur Adelaide",
+  "chez": "au laboratoire EMGCU de l'Université Gustave Eiffel",
+  "att": "À l'attention de M. Lucas Adelaide, laboratoire EMGCU",
+  "poste": "Stage développement d'une application Python de détection des fissures dans le béton",
+  "lieu": "Champs-sur-Marne (77)",
+  "cv": "dev",
+  "lettre_pdf": "lettre-yasin-boukraa-emgcu-fissuration.pdf",
+  "objet": "Candidature : stage application Python de détection et de mesure des fissures dans le béton (2027)",
+  "duree": "3 mois",
+  "periode": "À partir du 5 avril 2027",
+  "match": [
+   [
+    "Programmer en Python",
+    "Votre offre demande de très bonnes connaissances en Python et la capacité à concevoir, structurer et tester un programme.",
+    "J'ai codé en Python la SAE Graphes (déterminisation, complémentation et minimisation d'automates finis) et WALL IS YOU, un jeu de puzzle sur grille avec menus et enregistrement des parties."
+   ],
+   [
+    "Interface graphique et interactions",
+    "L'application doit permettre de visualiser les détections, de sélectionner les fissures et de les corriger à la souris.",
+    "J'ai développé l'interface d'un jeu de gestion en Java avec JavaFX, et l'interface de WALL IS YOU en Python, pilotée par l'utilisateur. Le traitement d'image est ce que je viens apprendre."
+   ],
+   [
+    "Mesures, tableaux et export",
+    "Vous attendez des tableaux de résultats, des fichiers csv et une évaluation de la fiabilité des mesures.",
+    "Pour la SAE BDD, j'ai conçu une base PostgreSQL de 12 tables et une page de statistiques. Chaque SAE se termine par des tests, un rapport et une soutenance."
+   ]
+  ],
+  "apprendre": "le traitement d'image et la vision par ordinateur appliqués à un vrai besoin de recherche, et la conception d'un outil utilisé par des chercheurs en génie civil.",
+  "projets": [
+   "graph",
+   "java",
+   "bdd"
+  ],
+  "paras": [
+   "Étudiant en 2e année de BUT Informatique à l'IUT de Marne-la-Vallée, parcours développement d'applications, je vous adresse ma candidature pour votre stage de développement d'une application Python de détection et de mesure des fissures dans le béton. Mon IUT fixe le début du stage de 2e année aux vacances d'avril : je peux commencer le lundi 5 avril 2027 et effectuer les 3 mois prévus, avant le 31 août 2027.",
+   "Je programme en Python : pour la SAE Graphes, j'ai écrit la déterminisation et la minimisation d'automates finis, et j'ai réalisé WALL IS YOU, un jeu de puzzle sur grille avec menus et enregistrement des parties. J'ai aussi développé l'interface d'un jeu de gestion en Java avec JavaFX, et une application PHP sur une base PostgreSQL de 12 tables avec une page de statistiques.",
+   "Je n'ai pas encore fait de traitement d'image : c'est ce que je viens apprendre, avec la rigueur qu'exige une mesure fiable et reproductible. Depuis 2023, je gère des locations de villas en saison, ce qui m'a appris à écouter le besoin d'un utilisateur. Étudiant à la Cité Descartes, je rejoins facilement le laboratoire.",
+   "Construire un outil qui rend les relevés de fissuration plus fiables pour la chaire DÉCISION me motive beaucoup. Je serais ravi de vous présenter mes projets lors d'un entretien."
+  ],
+  "date": "8 décembre 2026",
+  "cv_titre": "Étudiant en 2e année de BUT Informatique, recherche un stage de développement d'une application Python de détection des fissures au laboratoire EMGCU",
+  "cv_accroche": "Votre stage consiste à développer en Python un outil de détection et de mesure des fissures, avec une interface graphique et un export des résultats. Je programme en Python (automates finis, jeu WALL IS YOU) et j'ai développé une interface en Java avec JavaFX. Disponible pour 3 mois à partir du 5 avril 2027.",
+  "cv_projets": [
+   "graph",
+   "wall",
+   "java",
+   "bdd",
+   "boggle",
+   "old",
+   "msm"
+  ],
+  "salut": "Monsieur"
  }
 }
