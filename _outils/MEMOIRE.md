@@ -15,16 +15,22 @@ Ce fichier garde les consignes de Yasin et les règles de l'IUT. La tâche quoti
 - Il est fortement recommandé que le stage soit en lien avec le parcours développement. Missions acceptées : conception et développement d'applications, conception et développement de sites web, maintenance et tests de logiciels, support aux utilisateurs et conduite du changement, gestion et administration des données, installation, paramétrage et développement sur progiciel, assistance à la direction de projet informatique, migration informatique, administration de systèmes et réseaux.
 - Donc : priorité aux stages avec du développement (applications, web, tests, data, scripts, outils internes), puis support, systèmes et réseaux.
 ### BUT3 (stage ou alternance)
+- Stage BUT3 : 12 semaines minimum (420 heures), toujours gratifié. L'alternance suit le planning annuel de l'IUT.
 - Le stage ou l'apprentissage de 3e année doit OBLIGATOIREMENT être en lien avec le parcours développement : élaborer, faire évoluer ou maintenir une application, améliorer les performances, limiter l'impact environnemental d'une application, mettre en place des applications adaptées, lancer un nouveau projet, tests automatisés et intégration continue.
 - Donc : pour l'alternance BUT3, ne retenir que des postes de développeur (web, logiciel, applications, data avec développement, DevOps orienté développement). Pas de poste purement réseau, support ou technicien.
 - Rythme de l'alternance : selon le planning annuel fixé par l'IUT (le site de l'IUT indique une semaine à l'IUT, une semaine en entreprise). Contrat d'apprentissage, CFA partenaire : CFA Descartes.
 - Piste utile : une entreprise qui prend Yasin en stage BUT2 peut ensuite le prendre en alternance BUT3 (l'IUT accepte de proposer une période d'essai l'été avant l'apprentissage). Signaler ces entreprises en priorité.
 ### Conditions à vérifier avant de retenir une offre
-- Le tuteur en entreprise doit être un informaticien (expérience ou diplôme en informatique). Écarter les structures sans service ou personne informatique.
-- Pas de stage en télétravail complet.
-- Au-delà de 308 heures (44 jours), le stage doit être gratifié au minimum légal : écarter un stage non rémunéré de plus de 2 mois.
-- La convention se fait sur ESUP-Stage, avec la validation pédagogique de M. Fressin (responsable des stages). Prévoir 7 jours ouvrés de signature avant le début du stage.
-- Les conventions de stage se signent surtout de février à avril : les offres de stage courtes arrivent surtout entre janvier et mars.
+- Le tuteur en entreprise doit être un informaticien qui justifie de 2 ans d'expérience professionnelle en informatique (guide du 08/12/2026). Écarter les structures sans service ou personne informatique.
+- Télétravail complet : possible seulement sous conditions (annexe 2 du guide remplie par le tuteur) et fortement déconseillé par le département. Donc écarter les offres en full remote, le télétravail partiel est accepté s'il est inscrit dans la convention.
+- Au-delà de 308 heures (44 jours), le stage doit être gratifié au minimum légal (4,50 € net par heure en 2026, environ 630 € pour 20 jours). Un stage non payé de plus de 308 heures est illégal, même découpé en plusieurs périodes : écarter un stage non rémunéré de plus de 2 mois.
+- Durée hebdomadaire : 35 heures maximum (39 heures si la convention collective le permet).
+- Convention sur ESUP-Stage (esup-stage.univ-eiffel.fr), enseignant référent à indiquer : Thomas Fressin (responsable des stages). Aucun début de stage sans convention signée par toutes les parties. Faire valider la convention au plus tard 3 semaines avant le début (le circuit de signature dure en moyenne 7 jours ouvrés).
+- Côté entreprise, la convention est signée par le tuteur ET par un représentant légal (dirigeant ou RH), deux personnes différentes (sauf micro-entreprise). L'IUT préfère son propre modèle de convention.
+- Informations à demander à l'entreprise retenue (annexe 1 du guide) : raison sociale, statut juridique, effectif, SIRET, adresse du siège, téléphone, code APE ; nom, adresse et téléphone du service d'accueil ; nom, fonction, téléphone et email du tuteur ; sujet du stage (200 caractères), tâches (1000 caractères), compétences à acquérir (500 caractères), dates, gratification, congés, journée de solidarité, télétravail, confidentialité ; nom, fonction, téléphone et email du signataire.
+- Stage à l'étranger (ex. piste Tunisie) : uniquement en zone verte ou jaune de France Diplomatie, formulaire préalable au départ (annexe 3), gratification non obligatoire si la structure n'a pas son siège en France.
+- Les conventions se créent surtout de février à juin (pic en mars et avril) : les offres de stage courtes arrivent surtout entre janvier et mars. Le guide conseille de prospecter un grand nombre d'entreprises dès le départ.
+- La date exacte du début des vacances d'avril 2027 n'est donnée ni dans la note ni dans le guide du 08/12/2026 : ne jamais inventer de jour précis dans un mail, écrire « à partir des vacances universitaires d'avril 2027 ».
 
 ## Situation au 28/11/2026
 - Stage BUT2 : une piste retenue (Communauté d'agglomération de Marne et Gondoire). Yasin veut continuer à chercher mieux, surtout en développement. Ne pas recontacter Marne et Gondoire.
@@ -34,3 +40,4 @@ Ce fichier garde les consignes de Yasin et les règles de l'IUT. La tâche quoti
 - 28/11/2026 : tâche quotidienne, stage BUT2 et alternance BUT3, la qualité avant la quantité, numéros à appeler et lieux où se déplacer, brouillons Gmail uniquement (pas d'envoi automatique).
 - 28/11/2026 : pas de mail le samedi ni le dimanche. Le week-end, la tâche cherche et prépare les pages, mais ne crée aucun brouillon de candidature ni de relance ; les pistes par mail trouvées le week-end ont leur brouillon créé le lundi matin. Les appels sont proposés pour le lundi.
 - 28/11/2026 : un CV adapté à chaque candidature, selon la catégorie du poste (dev, dev-alternance, data, reseaux, technicien) et l'entreprise, généré par `_outils/cv.py --slug <slug>`. Pour l'alternance BUT3, toujours le CV dev-alternance adapté.
+- 10/12/2026 : Yasin a envoyé le guide des stages 2026 - 2027 du département (version du 08/12/2026). Règles mises à jour ci-dessus : tuteur avec 2 ans d'expérience en informatique, convention validée 3 semaines avant le début, gratification 4,50 € net par heure, full télétravail déconseillé, informations de l'annexe 1 à demander à l'entreprise retenue.
