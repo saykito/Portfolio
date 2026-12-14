@@ -32,6 +32,12 @@ Ce fichier garde les consignes de Yasin et les règles de l'IUT. La tâche quoti
 - Les conventions se créent surtout de février à juin (pic en mars et avril) : les offres de stage courtes arrivent surtout entre janvier et mars. Le guide conseille de prospecter un grand nombre d'entreprises dès le départ.
 - La date exacte du début des vacances d'avril 2027 n'est donnée ni dans la note ni dans le guide du 08/12/2026 : ne jamais inventer de jour précis dans un mail, écrire « à partir des vacances universitaires d'avril 2027 ».
 
+## Fonctionnement sans validation (Yasin dort pendant le lancement du matin)
+- Personne n'est là pour accepter une demande d'autorisation : le lancement ne doit jamais rester bloqué.
+- WebFetch : l'appeler UNIQUEMENT sur une adresse renvoyée par WebSearch dans le même lancement. Ne jamais l'appeler sur une adresse construite ou devinée, y compris les pages saykito.github.io/Portfolio/candidature/<slug>/ (c'est ce qui déclenche une demande d'autorisation).
+- Vérifier qu'une page est en ligne sans WebFetch : après le push, attendre 2 à 3 minutes puis `gh run list -R saykito/Portfolio --limit 3` (le déploiement « pages build and deployment » du commit doit être « completed / success ») et vérifier que candidature/<slug>/index.html est bien dans origin/main. Si c'est le cas, la page compte comme en ligne.
+- Si un outil demande malgré tout une autorisation ou est refusé : ne pas attendre, ne pas réessayer la même chose, passer à l'étape suivante et le signaler en une ligne dans le bilan.
+
 ## Situation au 28/11/2026
 - Stage BUT2 : une piste retenue (Communauté d'agglomération de Marne et Gondoire). Yasin veut continuer à chercher mieux, surtout en développement. Ne pas recontacter Marne et Gondoire.
 - Alternance BUT3 (rentrée 2027) : recherche lancée le 28/11/2026.
@@ -41,3 +47,4 @@ Ce fichier garde les consignes de Yasin et les règles de l'IUT. La tâche quoti
 - 28/11/2026 : pas de mail le samedi ni le dimanche. Le week-end, la tâche cherche et prépare les pages, mais ne crée aucun brouillon de candidature ni de relance ; les pistes par mail trouvées le week-end ont leur brouillon créé le lundi matin. Les appels sont proposés pour le lundi.
 - 28/11/2026 : un CV adapté à chaque candidature, selon la catégorie du poste (dev, dev-alternance, data, reseaux, technicien) et l'entreprise, généré par `_outils/cv.py --slug <slug>`. Pour l'alternance BUT3, toujours le CV dev-alternance adapté.
 - 10/12/2026 : Yasin a envoyé le guide des stages 2026 - 2027 du département (version du 08/12/2026). Règles mises à jour ci-dessus : tuteur avec 2 ans d'expérience en informatique, convention validée 3 semaines avant le début, gratification 4,50 € net par heure, full télétravail déconseillé, informations de l'annexe 1 à demander à l'entreprise retenue.
+- 14/12/2026 : Yasin dort pendant le lancement du matin et ne veut plus de demandes d'autorisation pour les recherches. Voir la section « Fonctionnement sans validation » : WebFetch seulement sur les adresses trouvées par WebSearch, pages vérifiées avec gh run list.
