@@ -229,5 +229,16 @@
   "pages": 1,
   "brouillons": 0,
   "relances": 0
+ },
+ {
+  "date": "2026-12-15",
+  "heure": "7h56",
+  "declenchement": "Automatique",
+  "statut": "Réussi",
+  "duree_min": 45,
+  "entreprises": 0,
+  "pages": 0,
+  "brouillons": 0,
+  "relances": 0
  }
 ]
