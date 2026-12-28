@@ -1643,5 +1643,58 @@
    "wall",
    "boggle"
   ]
+ },
+ "aws-data-center": {
+  "name": "Amazon Web Services",
+  "ref": "AWS",
+  "chez": "dans les data centers d'Amazon Web Services en Île-de-France",
+  "poste": "Stage Data Centre Technician (2027)",
+  "lieu": "Paris (Île-de-France)",
+  "cv": "reseaux",
+  "lettre_pdf": "lettre-yasin-boukraa-aws-data-center.pdf",
+  "objet": "Candidature : stage Data Centre Technician 2027, 12 semaines (avril à août 2027)",
+  "duree": "12 semaines",
+  "match": [
+   [
+    "Diagnostic réseau",
+    "Vos techniciens diagnostiquent les pannes matérielles et réseau des serveurs des data centers AWS.",
+    "En TP, j'ai monté une infrastructure réseau avec adressage IP et DHCP, travaillé le routage et les VLAN sous Cisco Packet Tracer, et diagnostiqué des pannes avec Wireshark, ping et traceroute."
+   ],
+   [
+    "Serveurs et Linux",
+    "Le stage comprend des interventions physiques sur des serveurs (remplacement de disques SSD et HDD) sous la supervision de techniciens expérimentés.",
+    "J'ai installé un dual boot Debian / Windows, configuré des services Linux (SSH, Apache, DNS) en Bash sur des machines virtuelles VirtualBox et VMware."
+   ],
+   [
+    "Tickets et rigueur",
+    "Chaque intervention suit un ticket avec un délai à respecter (SLA) et se coordonne avec le manager et les prestataires sur site.",
+    "Responsable de la gestion locative de villas en saison depuis 2023, j'ai l'habitude de traiter des demandes dans des délais courts, de prioriser et de rendre compte."
+   ]
+  ],
+  "apprendre": "le fonctionnement d'un data center à très grande échelle, le diagnostic matériel des serveurs et le dépannage réseau en production, aux côtés des techniciens AWS.",
+  "projets": [
+   "net",
+   "boot",
+   "bdd"
+  ],
+  "paras": [
+   "Étudiant en 2e année de BUT Informatique à l'IUT de Marne-la-Vallée, je vous adresse ma candidature pour votre stage Data Centre Technician 2027 à Paris. Je recherche un stage de 2 mois minimum, débutant en avril 2027 jusqu'à fin août 2027 : un stage de 12 semaines à temps plein, à partir du deuxième trimestre 2027, s'inscrit exactement dans cette période. Mon diplôme de BUT est prévu en juin 2028.",
+   "Votre offre associe le diagnostic matériel et réseau des serveurs, les interventions physiques sous supervision et le suivi des tickets. En TP, j'ai monté une infrastructure réseau avec adressage IP et DHCP, travaillé le routage et les VLAN sous Cisco Packet Tracer, et diagnostiqué des pannes avec Wireshark, ping et traceroute. J'ai configuré des services Linux (SSH, Apache, DNS) sur des machines virtuelles VirtualBox et VMware, et installé un dual boot Debian / Windows. Je programme aussi en Python et en Bash, ce qui m'aide à automatiser les tâches répétitives.",
+   "Je ne connais pas encore le travail en data center de production : c'est ce que je viens apprendre auprès de vos techniciens. Depuis 2023, je gère des locations de villas en saison, ce qui m'a appris à prioriser, à respecter des délais et à travailler avec des prestataires sur place. Je parle couramment anglais, et je suis titulaire du permis B et véhiculé, ce qui me permet de me rendre sur vos sites en Île-de-France.",
+   "Après mes études, je veux m'orienter vers les réseaux et les infrastructures : découvrir les data centers d'AWS serait une étape décisive. Je serais ravi d'en parler avec vous lors d'un entretien."
+  ],
+  "date": "28 décembre 2026",
+  "cv_titre": "Étudiant en 2e année de BUT Informatique, recherche un stage Data Centre Technician de 12 semaines chez AWS en Île-de-France",
+  "cv_accroche": "Le stage de technicien data center d'AWS correspond à ce que je veux faire : diagnostiquer et réparer du matériel et des réseaux en production. En TP, j'ai monté une infrastructure réseau (adressage IP, DHCP, routage), configuré des services Linux et diagnostiqué des pannes avec Wireshark. Disponible pour 12 semaines à temps plein entre avril et fin août 2027, anglais courant, permis B et véhiculé.",
+  "cv_projets": [
+   "net",
+   "boot",
+   "bdd",
+   "old",
+   "graph",
+   "java",
+   "wall"
+  ],
+  "att": "À l'attention d'Amazon Web Services (équipe Data Center Operations)"
  }
 }
